@@ -1,0 +1,88 @@
+<div class="container mt-5">
+  <div class="encabezado-empleados">
+    <div>
+      <h1 class="titulo-empleados">
+        Gestión de Empleados
+      </h1>
+      <p class="subtitulo">
+        Administra y consulta la información de los empleados
+      </p>
+    </div>
+    <div class="acciones">
+      <a routerLink="/empleadocrear">
+        <button class="btn btn-success btn-lg">
+          + Crear Empleado
+        </button>
+      </a>
+    </div>
+
+  </div>
+
+  <div class="table-responsive tabla-contenedor">
+
+    <table class="table table-hover align-middle">
+
+      <thead>
+
+        <tr>
+          <th>Nombre</th>
+          <th>Puesto</th>
+          <th>Oficina</th>
+          <th>Salario</th>
+          <th class="text-center">Opciones</th>
+        </tr>
+
+      </thead>
+
+      <tbody>
+
+        @for (empleado of empleadoService.empleados; track empleado._id) {
+          <tr>
+            <td>
+              <a
+                [routerLink]="['/empleado', empleado._id]"
+                class="nombre-empleado"
+              >
+                {{ empleado.name }}
+              </a>
+            </td>
+            <td>{{ empleado.position }}</td>
+            <td>{{ empleado.office }}</td>
+            <td>
+              ${{ empleado.salary }}
+            </td>
+
+            <td>
+
+              <div class="botones">
+
+                <a
+                  [routerLink]="['/empleadocrear', empleado._id]"
+                >
+                  <button class="btn btn-primary">
+                    Editar
+                  </button>
+                </a>
+
+                <button
+                  class="btn btn-danger"
+                  (click)="deleteEmpleado(empleado._id)"
+                >
+                  Eliminar
+                </button>
+
+              </div>
+
+            </td>
+
+          </tr>
+
+        }
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+</div>

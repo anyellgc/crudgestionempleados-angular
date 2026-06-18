@@ -1,0 +1,13 @@
+.card{
+  max-width:700px;
+  margin:auto;
+  border:none;
+}
+
+.card-header{
+  text-align:center;
+}
+
+button{
+  width:100%;
+}

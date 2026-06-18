@@ -1,0 +1,21 @@
+.encabezado-productos{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:30px;
+}
+
+h1{
+  color:#0d6efd;
+  font-weight:bold;
+}
+
+.table{
+  border-radius:10px;
+  overflow:hidden;
+}
+
+thead{
+  background:#198754;
+  color:white;
+}

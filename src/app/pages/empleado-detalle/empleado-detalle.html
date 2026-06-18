@@ -1,0 +1,51 @@
+<div class="detalle-container">
+
+  <h2>Detalle del Empleado</h2>
+
+  @if(selectedEmpleado._id){
+
+    <table class="tabla-detalle">
+
+      <tr>
+        <th>ID</th>
+        <td>{{ selectedEmpleado._id }}</td>
+      </tr>
+
+      <tr>
+        <th>Nombre</th>
+        <td>{{ selectedEmpleado.name }}</td>
+      </tr>
+
+      <tr>
+        <th>Cargo</th>
+        <td>{{ selectedEmpleado.position }}</td>
+      </tr>
+
+      <tr>
+        <th>Oficina</th>
+        <td>{{ selectedEmpleado.office }}</td>
+      </tr>
+
+      <tr>
+        <th>Salario</th>
+        <td>${{ selectedEmpleado.salary }}</td>
+      </tr>
+
+    </table>
+
+  } @else {
+
+    <div class="cargando">
+      Cargando empleado...
+    </div>
+
+  }
+
+  <a
+    routerLink="/empleado"
+    class="btn-volver"
+  >
+    Volver al listado
+  </a>
+
+</div>

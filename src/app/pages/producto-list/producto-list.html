@@ -1,0 +1,43 @@
+<div class="container mt-5">
+  <div class="encabezado-productos">
+    <h1>Gestión de Productos</h1>
+    <a
+      routerLink="/productocrear"
+      class="btn btn-success btn-lg">
+      + Nuevo Producto
+    </a>
+  </div>
+  <table class="table table-hover shadow">
+    <thead>
+      <tr>
+        <th>Nombre</th>
+        <th>Descripción</th>
+        <th>Precio</th>
+        <th>Stock</th>
+        <th>Opciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for(producto of productoService.productos; track producto._id){
+      <tr>
+        <td>{{ producto.nombre }}</td>
+        <td>{{ producto.descripcion }}</td>
+        <td>${{ producto.precio }}</td>
+        <td>{{ producto.stock }}</td>
+        <td>
+          <a
+            [routerLink]="['/productocrear', producto._id]"
+            class="btn btn-warning btn-sm me-2">
+            Editar
+          </a>
+          <button
+            class="btn btn-danger btn-sm"
+            (click)="deleteProducto(producto._id)">
+            Eliminar
+          </button>
+        </td>
+      </tr>
+      }
+    </tbody>
+  </table>
+</div>

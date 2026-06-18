@@ -1,0 +1,50 @@
+.navbar-sena{
+    background: linear-gradient(
+        135deg,
+        #198754,
+        #146c43
+    );
+}
+
+.navbar-brand{
+    color:white !important;
+    font-size:1.5rem;
+    font-weight:bold;
+}
+
+.nav-link{
+    color:white !important;
+    font-weight:500;
+    margin-left:10px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#d1ffe6 !important;
+    transform:translateY(-2px);
+}
+
+.banner-sena{
+    background:#f8f9fa;
+    padding:35px 20px;
+    border-bottom:1px solid #dee2e6;
+}
+
+.banner-sena h2{
+    color:#198754;
+    font-weight:bold;
+}
+
+.banner-sena p{
+    color:#6c757d;
+    margin-top:10px;
+    font-size:1.1rem;
+}
+
+.navbar-toggler{
+    border:1px solid white;
+}
+
+.navbar-toggler-icon{
+    filter: invert(1);
+}

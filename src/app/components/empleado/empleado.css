@@ -1,0 +1,112 @@
+.container {
+    margin-bottom: 60px;
+}
+
+/* ENCABEZADO */
+
+.encabezado-empleados {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.titulo-empleados {
+    color: #198754;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.subtitulo {
+    color: #6c757d;
+    font-size: 1.1rem;
+}
+
+.acciones {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* TABLA */
+
+.tabla-contenedor {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead {
+    background: #198754;
+    color: white;
+}
+
+.table thead th {
+    padding: 18px;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.table tbody td {
+    padding: 18px;
+    vertical-align: middle;
+}
+
+.table tbody tr:hover {
+    background: #f3fff8;
+}
+
+/* NOMBRE */
+
+.nombre-empleado {
+    text-decoration: none;
+    color: #198754;
+    font-weight: 600;
+}
+
+.nombre-empleado:hover {
+    color: #146c43;
+}
+
+/* BOTONES */
+
+.botones {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.btn-primary {
+    min-width: 90px;
+}
+
+.btn-danger {
+    min-width: 90px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .encabezado-empleados {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .acciones {
+        flex-direction: column;
+    }
+
+    .titulo-empleados {
+        font-size: 2rem;
+    }
+
+}

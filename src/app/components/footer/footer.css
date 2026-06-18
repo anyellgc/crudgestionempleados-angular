@@ -1,0 +1,29 @@
+.footer-sena{
+    background: #146c43;
+    color: white;
+    padding: 50px 0 20px;
+}
+
+.footer-sena h4,
+.footer-sena h5{
+    font-weight: bold;
+}
+
+.footer-sena a{
+    color: #d1ffe6;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.footer-sena a:hover{
+    color: white;
+    padding-left: 5px;
+}
+
+.footer-sena hr{
+    border-color: rgba(255,255,255,.3);
+}
+
+.footer-sena p{
+    margin-bottom: 10px;
+}

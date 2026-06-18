@@ -1,0 +1,30 @@
+.tarjeta-sena {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    box-shadow: 0 6px 18px rgba(0,0,0,.12);
+}
+
+.tarjeta-sena:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,.2);
+}
+
+.tarjeta-sena img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-title {
+    color: #198754;
+    font-weight: bold;
+}
+
+.card-text {
+    color: #6c757d;
+}
+
+.btn-success {
+    width: 100%;
+}

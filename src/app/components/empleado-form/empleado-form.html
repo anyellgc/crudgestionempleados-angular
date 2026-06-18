@@ -1,0 +1,64 @@
+<div class="container my-5">
+  <div class="card formulario-card shadow-lg">
+    <div class="card-header">
+      <h2>
+        {{ empleadoID ? 'Editar Empleado' : 'Registrar Empleado' }}
+      </h2>
+      <p>Gestión de información de empleados</p>
+    </div>
+    <div class="card-body">
+      <form [formGroup]="empleadoForm" (submit)="handleSubmit()">
+        <div class="mb-4">
+          <label for="empleadoNombre"class="form-label">Nombre Completo</label>
+          <input
+            type="text"
+            class="form-control"
+            id="empleadoNombre"
+            formControlName="name"
+            placeholder="Ingrese el nombre del empleado"
+          >
+        </div>
+        <div class="mb-4">
+          <label
+            for="empleadoPuesto"
+            class="form-label"
+          >Cargo</label>
+          <input
+            type="text"
+            class="form-control"
+            id="empleadoPuesto"
+            formControlName="position"
+            placeholder="Ingrese el cargo"
+          >
+        </div>
+        <div class="mb-4">
+          <label for="empleadoOficina"class="form-label">Oficina</label>
+          <input
+            type="text"
+            class="form-control"
+            id="empleadoOficina"
+            formControlName="office"
+            placeholder="Ingrese la oficina"
+          >
+        </div>
+        <div class="mb-4">
+          <label for="empleadoSalario"class="form-label">Salario</label>
+          <input
+            type="number"
+            class="form-control"
+            id="empleadoSalario"
+            formControlName="salary"
+            placeholder="Ingrese el salario"
+          >
+        </div>
+        <div class="text-center">
+          <button
+            [disabled]="empleadoForm.invalid"
+            class="btn btn-success btn-lg px-5">
+            {{ empleadoID ? 'Actualizar Empleado' : 'Guardar Empleado' }}
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

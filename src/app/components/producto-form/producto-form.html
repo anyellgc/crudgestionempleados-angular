@@ -1,0 +1,57 @@
+<div class="container mt-5">
+  <div class="card shadow">
+    <div class="card-header bg-success text-white">
+      <h3>
+        {{ productoID ? 'Editar Producto' : 'Crear Producto' }}
+      </h3>
+    </div>
+    <div class="card-body">
+      <form
+        [formGroup]="productoForm"
+        (submit)="handleSubmit()">
+        <div class="mb-3">
+          <label class="form-label">
+            Nombre
+          </label>
+          <input
+            type="text"
+            class="form-control"
+            formControlName="nombre">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">
+            Descripción
+          </label>
+          <textarea
+            rows="3"
+            class="form-control"
+            formControlName="descripcion">
+          </textarea>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">
+            Precio
+          </label>
+          <input
+            type="number"
+            class="form-control"
+            formControlName="precio">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">
+            Stock
+          </label>
+          <input
+            type="number"
+            class="form-control"
+            formControlName="stock">
+        </div>
+        <button
+          [disabled]="productoForm.invalid"
+          class="btn btn-success">
+          Guardar Producto
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
